@@ -1,4 +1,5 @@
 ## Mian Shakar Afzal
+Beyond what I know lies what I can discover; beyond what I create lies who I can become. ⭐
 
 <!--
 **SHAKAR-AFZAL/SHAKAR-AFZAL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
