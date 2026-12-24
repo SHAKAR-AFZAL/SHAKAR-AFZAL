@@ -1,97 +1,57 @@
-&#x20;\<h1 align="center">
-&#x20; Hey \<img src="[https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif](https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif)" height="30px" width="30px"> I'm MIAN SHAKAR AFZAL
-\</h1>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm MIAN SHAKAR AFZAL</h1>
 
-\<p align="center">
-&#x20; \<em>Beyond what I know lies what I can discover; beyond what I create lies who I can become. ⭐\</em>
-\</p>
-
-\<p align="center">   Exploring Data Science, one concept and one project at a time. \</p>
-
-\<img src="[https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif](https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif)" alt="Banner" width="100%" />
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
 
-- 🎓 Computer Science undergraduate at NUTECH, Islamabad.
-- 🐍 Building a strong foundation in Python, SQL, and Data Analysis.
-- 📊 Interested in Data Science, Machine Learning, and Artificial Intelligence.
-- 🧠 Exploring intelligent systems through practical projects.
-- 🎯 Working towards becoming a Data Scientist and AI Engineer.
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=shakar-afzal"><img src="https://www.gitskins.com/api/section/stats?username=shakar-afzal&theme=github-dark&mode=dark" alt="shakar-afzal's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=shakar-afzal&theme=nightowl&hide_border=true&cache_seconds=86400" alt="shakar-afzal's GitHub Streak" width="49%" />
+</p>
 
-## 🛠️ Languages & Technologies
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=shakar-afzal&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=shakar-afzal&theme=github-dark&mode=dark" alt="MIAN SHAKAR AFZAL's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=shakar-afzal&theme=github-dark&mode=dark" alt="shakar-afzal's Activity Graph" />
+</p>
 
-**Programming Languages**
+## 🛠️ Languages & Tools
 
-\<p align="left">
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg)" width="42" height="42" alt="Python"/>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg)" width="42" height="42" alt="SQL"/>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg)" width="42" height="42" alt="C++"/>
-\</p>
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
 
-**Data Analysis & Visualization**
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-\<p align="left">   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg)" width="42" height="42" alt="NumPy"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg)" width="42" height="42" alt="Pandas"/>   \<img src="[https://upload.wikimedia.org/wikipedia/commons/8/84/Matplotlib_icon.svg](https://upload.wikimedia.org/wikipedia/commons/8/84/Matplotlib_icon.svg)" width="42" height="42" alt="Matplotlib"/>   \<img src="[https://seaborn.pydata.org/\_images/logo-mark-lightbg.svg](https://seaborn.pydata.org/_images/logo-mark-lightbg.svg)" width="42" height="42" alt="Seaborn"/>   \<img src="[https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg](https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg)" width="42" height="42" alt="Power BI"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/tableau/tableau-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/tableau/tableau-original.svg)" width="42" height="42" alt="Tableau"/> \</p>
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-**Machine Learning & Deep Learning**
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-\<p align="left">
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg)" width="42" height="42" alt="Scikit-learn"/>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg)" width="42" height="42" alt="TensorFlow"/>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg)" width="42" height="42" alt="PyTorch"/>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/keras/keras-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/keras/keras-original.svg)" width="42" height="42" alt="Keras"/>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg)" width="42" height="42" alt="OpenCV"/>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/huggingface/huggingface-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/huggingface/huggingface-original.svg)" width="42" height="42" alt="Hugging Face"/>
-\</p>
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-**Generative AI & Data Engineering**
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
 
-\<p align="left">
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/langchain/langchain-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/langchain/langchain-original.svg)" width="42" height="42" alt="LangChain"/>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/apacheairflow/apacheairflow-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/apacheairflow/apacheairflow-original.svg)" width="42" height="42" alt="Apache Airflow"/>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original.svg)" width="42" height="42" alt="Apache Kafka"/>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg)" width="42" height="42" alt="PostgreSQL"/>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg)" width="42" height="42" alt="MongoDB"/>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg)" width="42" height="42" alt="Redis"/>
-\</p>
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-**Development, Deployment & Cloud**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=shakar-afzal&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=shakar-afzal&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=shakar-afzal&theme=github-dark&mode=dark" />
+</picture>
 
-\<p align="left">   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg)" width="42" height="42" alt="FastAPI"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg)" width="42" height="42" alt="Flask"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg)" width="42" height="42" alt="Docker"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg)" width="42" height="42" alt="Kubernetes"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg)" width="42" height="42" alt="AWS"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg)" width="42" height="42" alt="Google Cloud"/>   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mlflow/mlflow-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mlflow/mlflow-original.svg)" width="42" height="42" alt="MLflow"/> \</p>
+<div align="center">
+  <!---->
+</div>
 
-**Tools & Environment**
-
-\<p align="left">
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg)" width="42" height="42" alt="Git"/>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg)" width="42" height="42" alt="GitHub"/>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg)" width="42" height="42" alt="VS Code"/>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg)" width="42" height="42" alt="Jupyter"/>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/anaconda/anaconda-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/anaconda/anaconda-original.svg)" width="42" height="42" alt="Anaconda"/>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg)" width="42" height="42" alt="Linux"/>
-\</p>
-
-## 📊 GitHub Stats & Activity
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=SHAKAR-AFZAL&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=SHAKAR-AFZAL\&show_icons=true\&theme=github_dark\&hide_border=true)" width="49%" />
-&#x20; \<img src="[https://streak-stats.demolab.com/?user=SHAKAR-AFZAL&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com/?user=SHAKAR-AFZAL\&theme=github-dark-blue\&hide_border=true)" width="49%" />
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SHAKAR-AFZAL&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=SHAKAR-AFZAL\&layout=compact\&theme=github_dark\&hide_border=true)" />
-\</p>
-
-## 🔗 Connect With Me
-
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/mian-shakar-afzal-959b443a/](https://www.linkedin.com/in/mian-shakar-afzal-959b443a/)">
-&#x20;   \<img src="[https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg](https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg)" width="40" height="40" alt="LinkedIn"/>
-&#x20; \</a>
-&#x20; \&nbsp;
-&#x20; \<a href="mailto\:mianshakarafzal\@gmail.com">
-&#x20;   \<img src="[https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg](https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg)" width="40" height="40" alt="Gmail"/>
-&#x20; \</a>
-&#x20; \&nbsp;
-&#x20; \<a href="[https://github.com/SHAKAR-AFZAL](https://github.com/SHAKAR-AFZAL)">
-&#x20;   \<img src="[https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Github.svg](https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Github.svg)" width="40" height="40" alt="GitHub"/>
-&#x20; \</a>
-\</p>
+<p align="center"><sub>MIAN SHAKAR AFZAL · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=shakar-afzal">GitSkins</a></sub></p>
