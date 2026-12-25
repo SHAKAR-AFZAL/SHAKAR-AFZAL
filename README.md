@@ -1,10 +1,7 @@
-
 <!-- ==================== PROFILE HEADER ==================== -->
-
 <h1 align="center">
   <img src="https://capsule-render.vercel.app/api?type=transparent&height=110&text=MIAN%20SHAKAR%20AFZAL&fontSize=48&fontColor=FFD700&fontAlign=50&fontAlignY=55&stroke=FFA500&strokeWidth=2&animation=twinkling" alt="MIAN SHAKAR AFZAL">
 </h1>
-
 <p align="left">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00BFFF&center=false&vCenter=true&width=750&lines=Data+Analytics+%7C+Business+Intelligence;Aspiring+Data+Scientist;Exploring+Machine+Learning+%26+AI" alt="Animated Introduction">
 </p>
@@ -13,7 +10,7 @@
 
 <!-- ==================== ABOUT ME ==================== -->
 
-<h2 align="left">👨‍💻 About Me</h2>
+<h2 align="left">About Me</h2>
 
 I'm a Computer Science undergraduate at NUTECH, Islamabad, passionate about transforming data into meaningful insights and building intelligent solutions.
 
@@ -29,7 +26,7 @@ I believe in continuous learning, practical implementation, and growing through 
 
 <!-- ==================== TECHNICAL SKILLS ==================== -->
 
-<h2 align="left">🛠️ Technical Skills</h2>
+<h2 align="left">Technical Skills</h2>
 
 <h3 align="left">Programming & Data Analysis</h3>
 
@@ -66,7 +63,7 @@ I believe in continuous learning, practical implementation, and growing through 
 
 <!-- ==================== FEATURED PROJECTS ==================== -->
 
-<h2 align="left">🚀 Featured Projects</h2>
+<h2 align="left">Featured Projects</h2>
 
 <h3 align="left">📊 Data Analytics & Business Intelligence</h3>
 
@@ -98,7 +95,7 @@ I believe in continuous learning, practical implementation, and growing through 
 | 11 | Movie Recommendation System | Recommending movies based on user preferences. | Python, ML |
 | 12 | Credit Card Fraud Detection | Identifying potentially fraudulent transactions. | Python, Scikit-learn |
 
-<h3 align="left">💻 Other Projects</h3>
+<h3 align="left">🎓 Academic Projects</h3>
 
 | Project | Description | Technologies |
 |:---|:---|:---|
@@ -110,7 +107,7 @@ I believe in continuous learning, practical implementation, and growing through 
 
 <!-- ==================== GITHUB ACTIVITY ==================== -->
 
-<h2 align="left">📈 GitHub Activity</h2>
+<h2 align="left">GitHub Activity</h2>
 
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=SHAKAR-AFZAL&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics">
@@ -128,7 +125,7 @@ I believe in continuous learning, practical implementation, and growing through 
 
 <!-- ==================== CONTRIBUTION ACTIVITY ==================== -->
 
-<h2 align="left">📊 Contribution Activity</h2>
+<h2 align="left">Contribution Activity</h2>
 <p align="left">
   <img src="https://github.pumbas.net/api/contributions/SHAKAR-AFZAL" width="100%" alt="GitHub Contributions">
 </p>
