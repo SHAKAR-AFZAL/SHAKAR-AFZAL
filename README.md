@@ -137,22 +137,22 @@ I believe in continuous learning, practical implementation, and growing through 
 ## 🔗 Connect with Me
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/mian-shakar-afzal-959b443a8/" target="_blank" style="text-decoration:none;">
-    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="40" height="40" style="margin-right:15px; border:0;">
+  <a href="https://www.linkedin.com/in/mian-shakar-afzal-959b443a8/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="50" height="50" style="margin-right:18px;">
   </a>
-  <a href="mailto:mianshakarafzal@gmail.com" style="text-decoration:none;">
-    <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" width="40" height="40" style="margin-right:15px; border:0;">
+  <a href="mailto:mianshakarafzal@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" width="50" height="50" style="margin-right:18px;">
   </a>
-  <a href="https://github.com/SHAKAR-AFZAL" target="_blank" style="text-decoration:none;">
-    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="40" height="40" style="border:0;">
+  <a href="https://github.com/SHAKAR-AFZAL" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="50" height="50">
   </a>
 </p>
----
 
 <!-- ==================== SIGNATURE QUOTE ==================== -->
-
-<div align="left">
-
-  <img src="https://readme-svg-typing-generator.vercel.app/api?lines=%E2%80%9CBeyond+what+I+know+lies+what+I+can+discover%3B%20Beyond+what+I+create+lies+who+I+can+become.%E2%80%9D+%E2%AD%90&animation=rainbow&multiline=true&repeat=true&font=serif&size=19&width=1000&height=110&center=false&vCenter=true" alt="My Quote">
-
-</div>
+<table>
+  <tr>
+    <td>
+      <img src="https://readme-svg-typing-generator.vercel.app/api?lines=%E2%80%9CBeyond+what+I+know+lies+what+I+can+discover%3B%20Beyond+what+I+create+lies+who+I+can+become.%E2%80%9D+%E2%AD%90&animation=rainbow&multiline=true&repeat=true&font=serif&size=24&width=1400&height=135&center=false&vCenter=true" alt="My Quote">
+    </td>
+  </tr>
+</table>
